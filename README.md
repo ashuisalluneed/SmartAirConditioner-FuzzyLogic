@@ -127,10 +127,10 @@ python main.py
 
 ## 👥 Team
 
-| GitHub | Role |
-|--------|------|
-| [@ashuisalluneed](https://github.com/ashuisalluneed)
-| [@Nishant2817](https://github.com/Nishant2817) 
+| GitHub |
+|--------|
+| [@ashuisalluneed](https://github.com/ashuisalluneed) |
+| [@Nishant2817](https://github.com/Nishant2817) |
 
 ---
 
