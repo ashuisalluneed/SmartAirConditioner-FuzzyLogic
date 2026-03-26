@@ -1,0 +1,7 @@
+==================================================
+  Smart Air Conditioner - Fuzzy Logic System
+==================================================
+
+[Running Sample Test Cases]
+
+  [Cool & Dry]
